@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: rgb(77, 5, 77);
+    color: #fff;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+}
+
+/* Glass card */
+.container {
+    position: relative;
+    z-index: 1;
+    width: 90%;
+    max-width: 600px;
+    padding: 50px 40px;
+    background: rgba(255, 255, 255, 0.04);
+    backdrop-filter: blur(18px);
+    border-radius: 25px;
+    box-shadow: 0 0 40px rgba(160, 132, 255, 0.2);
+    text-align: center;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.container h1 {
+    font-size: 32px;
+    font-weight: 600;
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+    color: #a084ff;
+}
+
+.container h1 span {
+    color: #ff4ecd;
+    border-bottom: 3px solid #ff4ecd;
+    padding-bottom: 5px;
+}
+
+/* Display */
+.display {
+    width: 100%;
+    margin: 30px 0;
+    background: rgba(255, 255, 255, 0.08);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18px 22px;
+    border-radius: 15px;
+    border: 1px solid rgba(255,255,255,0.12);
+    box-shadow: inset 0 0 15px rgba(160, 132, 255, 0.15);
+}
+
+.display input {
+    border: none;
+    outline: none;
+    font-size: 22px;
+    background: transparent;
+    color: #fff;
+    width: 100%;
+}
+
+.display img {
+    width: 28px;
+    cursor: pointer;
+    transition: 0.3s;
+    filter: invert(90%);
+}
+
+.display img:hover {
+    transform: scale(1.1);
+    filter: drop-shadow(0 0 6px #ff4ecd);
+}
+
+/* Button */
+.container button {
+    background: linear-gradient(45deg, #a084ff, #ff4ecd);
+    border: none;
+    color: white;
+    font-size: 20px;
+    font-weight: 600;
+    padding: 14px 30px;
+    border-radius: 12px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    transition: 0.3s;
+    box-shadow: 0 0 20px rgba(160, 132, 255, 0.3);
+}
+
+.container button img {
+    width: 24px;
+    margin-right: 8px;
+}
+
+.container button:hover {
+    background: linear-gradient(45deg, #b69cff, #ff6edf);
+    box-shadow: 0 0 28px rgba(255, 78, 205, 0.4);
+    transform: translateY(-3px);
+}
+
+
+
+
+
